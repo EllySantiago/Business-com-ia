@@ -1,4 +1,4 @@
-# Bussines-com-ia-
+# Bussines-com-ia
 minhas criações com inteligencias artificiais classificadas por aplicativo e resultado produzido, além de observações e anotações sobre o fluxo de criação, historico de versões disponivel
 ## objetivos:
 ### acompanhar a evolução das ideias a cada prompt
